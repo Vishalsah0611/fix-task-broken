@@ -1,0 +1,108 @@
+{
+    "id": "43dfeb95-bdac-4092-b69a-c4402aa085f7",
+    "task_name": "dynamo/log-report",
+    "trial_name": "log-report__c73ib7F",
+    "trial_uri": "file:///C:/Users/Lenovo/Downloads/fix-task-broken/jobs/2026-07-15__15-25-33/log-report__c73ib7F",
+    "task_id": {
+        "path": "log-report"
+    },
+    "source": "fix-task-broken",
+    "task_checksum": "1af7a93cde26dfcc1e8b8a789c5b8291980b2344864a8c12aa12f915ccb61cb4",
+    "config": {
+        "task": {
+            "path": "log-report",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "fix-task-broken"
+        },
+        "trial_name": "log-report__c73ib7F",
+        "trials_dir": "jobs\\2026-07-15__15-25-33",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "nop",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "71dd7501-b4a3-41e6-ba7f-e323c906ecf8"
+    },
+    "agent_info": {
+        "name": "nop",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-07-15T09:55:34.015473Z",
+    "finished_at": "2026-07-15T09:55:55.205085Z",
+    "environment_setup": {
+        "started_at": "2026-07-15T09:55:34.151657Z",
+        "finished_at": "2026-07-15T09:55:41.622808Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-07-15T09:55:41.622957Z",
+        "finished_at": "2026-07-15T09:55:41.623125Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-07-15T09:55:41.623330Z",
+        "finished_at": "2026-07-15T09:55:41.623546Z"
+    },
+    "verifier": {
+        "started_at": "2026-07-15T09:55:42.404659Z",
+        "finished_at": "2026-07-15T09:55:44.183993Z"
+    },
+    "step_results": null
+}

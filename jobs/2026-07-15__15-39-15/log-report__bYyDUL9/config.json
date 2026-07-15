@@ -1,0 +1,9 @@
+{
+    "task": {
+        "path": "log-report",
+        "source": "fix-task-broken"
+    },
+    "trial_name": "log-report__bYyDUL9",
+    "trials_dir": "jobs\\2026-07-15__15-39-15",
+    "job_id": "07c4ff52-5554-4105-b3fd-35b22b477647"
+}
